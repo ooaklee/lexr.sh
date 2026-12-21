@@ -382,7 +382,7 @@ jobs:
           gh release create "${RELEASE_NAME}" \
             --target "${OE_MAIN_REVISION}" \
             --draft \
-            --title "${RELEASE_NAME}" \
+            --title "Surface Pro 11 - ${RELEASE_NAME#sp11-qcom-x1e-} (experimental)" \
             --notes-file "${notes_file}" \
             "${assets[@]}"
 
